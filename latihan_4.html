@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata_dan_feedback.html</title>
+</head>
+<body>
+    <h1>Biodata saya</h1>
+     <table border="1" cellpadding="8" cellpadding="0">
+     <tr>
+        <th>Nama</th>
+        <td>Dewi wahyu fahmala</td>
+     </tr>
+        <th>Tempat tanggal/lahir</th>
+        <td>Nganjuk, 5 maret 2009</td>
+    </tr>
+        <th>Alamat</th>
+        <td>Dsn.pengkol ds.ngrami kec.sukomoro kab.nganjuk</td>
+    </tr>
+        <th>No telepon</th>
+         <td>+62 0838-3247-2122</td>
+     </tr>
+     
+         </tbody> 
+    </table> 
+    <hr>
+    <h1>Formulir feedback</h1>
+    <form action="/submit-from" method="post"
+     <label for="nama">Nama Lengkap:</label><br> 
+        <input type="text" id="nama" name="nama" placeholder="Nama"><br><br>
+    
+        <label for="email">Email:</label><br> 
+    <input type="email" id="email" name="email" 
+     placeholder="Email"><br><br> 
+       
+     <label for="pesan">Pesan Anda:</label><br> 
+        <textarea id="pesan" name="pesan" rows="4" cols="50" placeholder="Tulis pesan 
+     Anda di sini"></textarea><br><br> 
+ 
+        <label for="puas ya">apakah anda puas dengan materi ini?:</label><br> 
+        <input type="radio" id="Ya" name="Ya" value="Ya"> 
+        <label for="Ya">Ya</label><br> 
+        <input type="radio" id="Tidak" name="Tidak" value=""> 
+        <label for="puas tidak">Tidak</label><br><br>
+
+         <label for="Topik">Topik yang ingin dipelajari selanjutnya:</label><br> 
+        <input type="checkbox" id="CSS" name="Topik[]" value="CSS"> 
+        <label for="CSS">CSS</label><br> 
+        <input type="checkbox" id="JavaScript" name="Topik[]" value="JavaScript"> 
+        <label for="desain">JavaScript</label><br> 
+        <input type="checkbox" id="PHP" name="Topik[]" value="PHP"> 
+        <label for="PHP">PHP</label><br><br> 
+ 
+
+        <input type="submit" value="Daftar"> 
+    </form> 
+    </body>
+    </html>
